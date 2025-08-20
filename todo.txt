@@ -1,0 +1,39 @@
+Authentication{
+    route(/user:[student-login,faculty-login,admin-login]),
+
+    *******************USER LOGIN**************************
+
+    /student-login{
+       Fullname
+       enrollNo
+
+        if OK - response.cookies redirect to home page
+
+       
+    },
+    /faculty-login{
+        Fullname/email
+        password
+    }
+    /admin-login{
+        fullname/email
+        password
+    }
+
+    *****************************USER SIGNUP************************************
+
+    //@@@@@@@@@@@@@@    ONLY FOR STUDENT  @@@@@@@@@@@@@@@@@@@@@@@@@@@@
+    /student-signup{
+        fullname
+        enrollNo
+        semester [editable]
+        email
+        address
+        contactNo [editable]
+    }
+}
+
+
+//----------------------------student Routes(/student)-------------------
+
+    /notes
